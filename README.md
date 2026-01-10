@@ -206,6 +206,13 @@ I care about **latency, signal-to-noise, blast radius, and real attackers**.
 ## 🎥 Project Demos (GIFs)
 
 <p align="center">
+<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="500"/>
+</p>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=wave&color=7F00FF&height=120&section=footer&animation=twinkling"/>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/dhyeysanghvi15/FaceRecognitionAttendanceSystem/main/demo.gif" width="300" />
   <img src="https://raw.githubusercontent.com/dhyeysanghvi15/Healthcare-Automation-System/main/demo.gif" width="300" />
 </p>
