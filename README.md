@@ -1,14 +1,19 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/security-observability.svg" width="100%" alt="Dhyey Sanghvi, security engineering. At Projacs I processed over 1 TB of security logs daily, monitored 12 AWS regions and cut alert triage time by 35%." />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/cloudfountain-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/security-observability.svg?v=cloudfountain-1" width="100%" alt="Dhyey Sanghvi, Cybersecurity and AI Engineer Intern at CloudFountain Inc. I test AI agents in Salesforce, review cloud access and verify API updates." />
+  </picture>
 </p>
 
 <p align="center">
-  <strong><a href="https://dhyeysanghvi15.github.io/aegis-cloud/">Aegis live demo</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
+  <strong><a href="https://dhyeysanghvi15.github.io/aegis-cloud/">Aegis live demo</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">sanghvidhyey@gmail.com</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
 </p>
 
-I'm **Dhyey Sanghvi**, a **Cybersecurity and AI Engineer Intern at CloudFountain** and a 2026 computer science graduate of Arizona State University. I build Go and Python services that help security teams verify audit logs, investigate alerts and recover from pipeline failures.
+I'm **Dhyey Sanghvi**, a **Cybersecurity and AI Engineer Intern at CloudFountain Inc.** I review cloud permissions and test what AI agents can read and change in Salesforce through OAuth 2.0 and the Model Context Protocol (MCP).
 
-At **Projacs International**, I normalized CloudTrail events from 12 AWS regions and sent them to Elasticsearch for anomaly detection. Automating that work cut alert triage time by **35%**.
+**When a deal stays in the same stage, what stopped the update?** In one test, I ask an agent to advance a Salesforce opportunity without a required next step. I check the tool calls, inspect the API response and read the record back. That tells me whether the agent declined the request or Salesforce rejected the change.
+
+[Try the Salesforce example on my portfolio](https://dhyeysanghvi.com/) &nbsp; · &nbsp; [View my two-page résumé](https://dhyeysanghvi.com/resume)
 
 ## Featured project · [Aegis](https://github.com/dhyeysanghvi15/aegis-cloud) · Cloud security and FinOps
 
@@ -34,6 +39,12 @@ If one audit event disappears and another arrives twice, the row count still loo
 
 The browser demo replays four simulated incidents. In a separate **single-host benchmark** with Kafka and ClickHouse, Relay verified **25,959 IDs per second** at the median across three runs of 100,000 synthetic events. Every ID reached its expected destination.
 
+### [Gatehouse](https://github.com/dhyeysanghvi15/gatehouse-mcp) · Access controls for AI agents
+
+What happens if an agent retries a credit after a timeout? I built a FastAPI gateway that checks the request with Open Policy Agent and stores the outcome in PostgreSQL. A retry returns the original result, so the simulated credit is applied only once. If the balance changes during review, Gatehouse rejects the stale request.
+
+[Try the Gatehouse demo](https://dhyeysanghvi15.github.io/gatehouse-mcp/) &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/gatehouse-mcp)
+
 ### [AutoTriage](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard) · Alert correlation and triage
 
 I built a FastAPI service that groups related alerts into cases. An append-only SQLite event log lets an analyst replay a decision and see why the service assigned a particular score. After I fixed a worker that paused between queued alerts, a local test processed **1,000 synthetic alerts at 312.9 alerts/sec** with zero failures.
@@ -58,15 +69,27 @@ I built an AWS lab that compares configuration snapshots and flags changes in ac
 
 [Compare sample scans](https://dhyeysanghvi15.github.io/cloudsentinel/scans/) &nbsp; · &nbsp; [Inspect the policy checker](https://github.com/dhyeysanghvi15/cloudsentinel/blob/main/api/app/policy_doctor.py)
 
+## Technical skills
+
+| Area | Tools |
+| --- | --- |
+| AI and API security | Salesforce, OAuth 2.0, Model Context Protocol, Open Policy Agent, Postman |
+| Security and observability | Elasticsearch, Kibana, Prometheus, Grafana, Suricata, Sigma, MITRE ATT&CK |
+| Backend and data | Go, Python, FastAPI, Kafka, ClickHouse, PostgreSQL, SQL, Apache Airflow, Node.js |
+| Cloud and infrastructure | AWS CloudTrail, IAM, S3, KMS, Docker, Terraform (lab), Azure (coursework) |
+| Testing and delivery | GitHub Actions, pytest, Playwright, Docker Compose |
+
 ## Experience
 
 **CloudFountain Inc.** · Cybersecurity and AI Engineer Intern · July 2026 – present
 
-I test what AI agents can read and change in Salesforce through OAuth 2.0 and the Model Context Protocol (MCP). I compare tool calls, error messages and saved records to tell whether an agent declined a request or Salesforce blocked an update.
+I review cloud access policies, authentication settings and API exposure against NIST guidance and CIS Controls. I also document Salesforce integration tests so the team can reproduce permission checks and verify which updates reach the database.
 
 **Projacs International** · Cybersecurity Analyst Intern · May – July 2024
 
-I built Python and PostgreSQL pipelines in Apache Airflow that reduced API telemetry latency from **2 seconds to 300 milliseconds**. I also configured IAM permissions, encryption and audit logging for an S3 data lake serving more than 100 users.
+I built Python and PostgreSQL pipelines in Apache Airflow that processed **over 1 TB of security telemetry daily** and reduced API telemetry latency from **2 seconds to 300 milliseconds**. I normalized CloudTrail events from **12 AWS regions** for Elasticsearch, cutting alert triage time by **35%**.
+
+I also configured least-privilege IAM policies, KMS encryption and audit logging for an S3 data lake serving more than 100 users.
 
 **Arizona State University** · Office Data Aide · August 2023 – January 2024
 
@@ -75,15 +98,6 @@ I automated data validation for 350+ faculty profiles with Python and Excel, red
 **Keepet Containers** · Cybersecurity and IT Intern · May – August 2023
 
 I tuned Suricata rules in Docker to reduce false positives by **26%** and correlated firewall, DHCP and application logs in Elasticsearch to reconstruct incidents.
-
-## Technical skills
-
-| Area | Tools |
-| --- | --- |
-| Security and observability | Elasticsearch, Kibana, Prometheus, Grafana, Suricata, Sigma, MITRE ATT&CK |
-| Backend and data | Go, Python, FastAPI, Kafka, ClickHouse, PostgreSQL, SQL, Apache Airflow, Node.js |
-| Cloud and infrastructure | AWS CloudTrail, IAM, S3, KMS, Docker, Terraform (lab), Azure (coursework) |
-| Testing and delivery | GitHub Actions, pytest, Playwright, Docker Compose |
 
 ## Education and availability
 
