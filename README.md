@@ -3,24 +3,36 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://dhyeysanghvi15.github.io/relay-telemetry/">Relay live demo</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
+  <strong><a href="https://dhyeysanghvi15.github.io/aegis-cloud/">Aegis live demo</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
 </p>
 
 I'm **Dhyey Sanghvi**, a **Cybersecurity and AI Engineer Intern at CloudFountain** and a 2026 computer science graduate of Arizona State University. I build Go and Python services that help security teams verify audit logs, investigate alerts and recover from pipeline failures.
 
 At **Projacs International**, I normalized CloudTrail events from 12 AWS regions and sent them to Elasticsearch for anomaly detection. Automating that work cut alert triage time by **35%**.
 
-## Featured project · [Relay](https://github.com/dhyeysanghvi15/relay-telemetry)
+## Featured project · [Aegis](https://github.com/dhyeysanghvi15/aegis-cloud) · Cloud security and FinOps
 
-**[Try the live demo](https://dhyeysanghvi15.github.io/relay-telemetry/)** &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/relay-telemetry) &nbsp; · &nbsp; [Benchmarks](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/benchmark.md) &nbsp; · &nbsp; [Failure tests](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/failure-drills.md)
+**[Open the live demo](https://dhyeysanghvi15.github.io/aegis-cloud/)** &nbsp; · &nbsp; [Case study](https://dhyeysanghvi.com/projects/aegis-cloud) &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/aegis-cloud) &nbsp; · &nbsp; [Test results](https://github.com/dhyeysanghvi15/aegis-cloud/actions/workflows/ci.yml)
+
+A checkout service is **$23,137 over forecast**. An archive is **$48 over**. Which should security investigate first? In this simulation, checkout handled more orders at a lower cost per order. The archive had a new external reader with access to restricted data.
+
+I built **Aegis** to connect cloud bills with access changes and business activity across 12 synthetic AWS and Azure workloads. Its Go and Python pipeline processed **70,488 Kafka deliveries** across two passes and recorded each of the **34,560 unique charges** once in PostgreSQL.
+
+[![Aegis dashboard showing cloud spend, risk exposure and a six-action response plan](https://raw.githubusercontent.com/dhyeysanghvi15/aegis-cloud/main/docs/console.png)](https://dhyeysanghvi15.github.io/aegis-cloud/)
+
+Try the [action planner](https://dhyeysanghvi15.github.io/aegis-cloud/#plan). Adding $10,000 to the budget leaves the plan unchanged. Giving the team one more engineering day lets it address a seventh issue.
+
+## More security projects
+
+### [Relay](https://github.com/dhyeysanghvi15/relay-telemetry) · Audit log reliability
+
+**[Try the Relay demo](https://dhyeysanghvi15.github.io/relay-telemetry/)** &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/relay-telemetry) &nbsp; · &nbsp; [Benchmarks](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/benchmark.md) &nbsp; · &nbsp; [Failure tests](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/failure-drills.md)
 
 If one audit event disappears and another arrives twice, the row count still looks right. I built **Relay** in Go to verify every event ID as it moves from Kafka to ClickHouse, including records sent to quarantine.
 
 [![Relay incident replay showing a worker draining the backlog after a 16-second outage](https://raw.githubusercontent.com/dhyeysanghvi15/relay-telemetry/main/docs/console.png)](https://dhyeysanghvi15.github.io/relay-telemetry/)
 
 The browser demo replays four simulated incidents. In a separate **single-host benchmark** with Kafka and ClickHouse, Relay verified **25,959 IDs per second** at the median across three runs of 100,000 synthetic events. Every ID reached its expected destination.
-
-## More security projects
 
 ### [AutoTriage](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard) · Alert correlation and triage
 
