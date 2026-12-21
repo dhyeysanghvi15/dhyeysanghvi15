@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="346" viewBox="0 0 1120 346" role="img" aria-labelledby="title description">
+  <title id="title">Dhyey Sanghvi · Security engineering</title>
+  <desc id="description">Twelve inputs converge on a security check. At Projacs International I worked with over one terabyte of security logs per day across 12 AWS regions and reduced alert triage time by 35%.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.4">
+      <stop stop-color="#0A172A"/><stop offset=".6" stop-color="#0F2140"/><stop offset="1" stop-color="#122B46"/>
+    </linearGradient>
+    <linearGradient id="wire" x2="1" y2="0">
+      <stop stop-color="#608DFF"/><stop offset="1" stop-color="#53F1D3"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#12899B" stop-opacity=".48"/><stop offset="1" stop-color="#16779C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#87B8E8" opacity=".2"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="346" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="346" fill="url(#bg)"/>
+    <rect x="642" width="478" height="218" fill="url(#dots)"/>
+    <ellipse cx="949" cy="111" rx="201" ry="188" fill="url(#light)"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M47 42l10 8-10 8m16 0h13" stroke="#5EEAD4" stroke-width="4"/>
+      <path d="M731 30H771Q790 30 801 47L825 84Q832 94 846 94H900 M706 46H762Q780 46 791 62L813 94 M753 62H779L803 94 M722 78H762Q778 78 791 94H846 M696 94H798 M748 110H901 M713 126H849L864 110 M735 142H777Q795 142 810 126 M690 158H770Q787 158 799 142H817 M748 174H786L819 140Q832 126 852 126H897 M709 190H779Q797 190 809 172L827 146Q843 126 861 126 M763 206H788Q805 206 821 184L854 139Q863 126 874 126" stroke="url(#wire)" stroke-width="2" opacity=".8"/>
+      <path d="M1013 110H1124 M1002 92H1042L1086 48H1124 M1002 128H1042L1086 172H1124" stroke="#59D9CF" stroke-width="2" opacity=".68"/>
+      <circle cx="949" cy="110" r="88" stroke="#56CCC7" stroke-opacity=".26" stroke-dasharray="2 7" stroke-width="2"/>
+      <path d="M949 35l65 37.5v75L949 185l-65-37.5v-75z" stroke="#53E7D4" stroke-width="2" fill="#0F3449"/>
+      <path d="M949 44l57 33v66l-57 33-57-33V77z" fill="#0C2238" stroke="#2B617C"/>
+      <path d="M949 73q12 10 33 13v21q0 27-33 43-33-16-33-43V86q21-3 33-13z" fill="#133F50" stroke="#5EEAD4" stroke-width="4"/>
+      <path d="M934 109l10 10 21-23" stroke="#F0FDFA" stroke-width="5"/>
+    </g>
+    <g fill="#83A8FF">
+      <circle cx="731" cy="30" r="4"/><circle cx="706" cy="46" r="4"/><circle cx="753" cy="62" r="4"/><circle cx="722" cy="78" r="4"/><circle cx="696" cy="94" r="4"/><circle cx="748" cy="110" r="4"/><circle cx="713" cy="126" r="4"/><circle cx="735" cy="142" r="4"/><circle cx="690" cy="158" r="4"/><circle cx="748" cy="174" r="4"/><circle cx="709" cy="190" r="4"/><circle cx="763" cy="206" r="4"/>
+    </g>
+    <g fill="#64F6D5"><circle cx="1086" cy="48" r="4"/><circle cx="1060" cy="110" r="4"/><circle cx="1086" cy="172" r="4"/></g>
+    <rect y="218" width="1120" height="128" fill="#08172C" opacity=".84"/>
+    <path d="M0 218H1120 M371 243v78M741 243v78" fill="none" stroke="#27465F" stroke-width="1.5"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="93" y="57" fill="#65EFDA" font-size="18" letter-spacing="3.8" font-weight="700">SECURITY ENGINEERING</text>
+      <text x="42" y="137" fill="#F8FBFF" font-size="79" letter-spacing="-3.3" font-weight="700">Dhyey Sanghvi</text>
+      <text x="47" y="183" fill="#CBDDF1" font-size="22">Cloud security  ·  Detection engineering  ·  Backend systems</text>
+      <g fill="#6CF0D8" font-weight="700" font-size="43">
+        <text x="46" y="276">1 TB+</text><text x="413" y="276">12</text><text x="782" y="276">35%</text>
+      </g>
+      <g fill="#D3E2F4" font-size="21">
+        <text x="46" y="312">Security logs per day</text><text x="413" y="312">AWS regions monitored</text><text x="782" y="312">Less time spent on triage</text>
+      </g>
+    </g>
+  </g>
+</svg>
