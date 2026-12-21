@@ -3,28 +3,30 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
+  <strong><a href="https://dhyeysanghvi15.github.io/relay-telemetry/">Relay live demo</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
 </p>
 
-I'm **Dhyey Sanghvi**, a **Cybersecurity and AI Engineer Intern at CloudFountain** and a 2026 computer science graduate of Arizona State University. I build Python services that help analysts trace alerts back to the events that triggered them.
+I'm **Dhyey Sanghvi**, a **Cybersecurity and AI Engineer Intern at CloudFountain** and a 2026 computer science graduate of Arizona State University. I build Go and Python services that help security teams verify audit logs, investigate alerts and recover from pipeline failures.
 
 At **Projacs International**, I normalized CloudTrail events from 12 AWS regions and sent them to Elasticsearch for anomaly detection. Automating that work cut alert triage time by **35%**.
 
-## Featured project · [AutoTriage](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard)
+## Featured project · [Relay](https://github.com/dhyeysanghvi15/relay-telemetry)
 
-I built a FastAPI service that groups related alerts into cases. Each step writes to an append-only SQLite event log so an analyst can replay a decision and see why the service assigned a particular score.
+**[Try the live demo](https://dhyeysanghvi15.github.io/relay-telemetry/)** &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/relay-telemetry) &nbsp; · &nbsp; [Benchmarks](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/benchmark.md) &nbsp; · &nbsp; [Failure tests](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/failure-drills.md)
 
-**Why the first load test timed out** — The worker paused after every alert, even when more were waiting. I changed it to pause only when the queue was empty. Here's one local run after the fix.
+If one audit event disappears and another arrives twice, the row count still looks right. I built **Relay** in Go to verify every event ID as it moves from Kafka to ClickHouse, including records sent to quarantine.
 
-| Local test | Ingestion rate | Failed events | Automated checks |
-| :--- | :--- | :--- | :--- |
-| 1,000 synthetic alerts | 312.9 alerts/sec | 0 | 26 tests + 3 browser tests passed |
+[![Relay incident replay showing a worker draining the backlog after a 16-second outage](https://raw.githubusercontent.com/dhyeysanghvi15/relay-telemetry/main/docs/console.png)](https://dhyeysanghvi15.github.io/relay-telemetry/)
+
+The browser demo replays four simulated incidents. In a separate **single-host benchmark** with Kafka and ClickHouse, Relay verified **25,959 IDs per second** at the median across three runs of 100,000 synthetic events. Every ID reached its expected destination.
+
+## More security projects
+
+### [AutoTriage](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard) · Alert correlation and triage
+
+I built a FastAPI service that groups related alerts into cases. An append-only SQLite event log lets an analyst replay a decision and see why the service assigned a particular score. After I fixed a worker that paused between queued alerts, a local test processed **1,000 synthetic alerts at 312.9 alerts/sec** with zero failures.
 
 [Read the test report](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard/blob/main/TEST_REPORT.md) &nbsp; · &nbsp; [Run the project](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard/blob/main/autotriage/docs/runbook.md)
-
-## Explore the security labs
-
-These projects use synthetic data. The demos and investigation reports open in your browser.
 
 ### [Detection Pack Lab](https://github.com/dhyeysanghvi15/detection-pack-lab) · Testing detection rules
 
@@ -66,8 +68,8 @@ I tuned Suricata rules in Docker to reduce false positives by **26%** and correl
 
 | Area | Tools |
 | --- | --- |
-| Security and observability | Elasticsearch, Kibana, Prometheus, Suricata, Sigma, MITRE ATT&CK |
-| Backend and data | Python, FastAPI, SQL, PostgreSQL, Apache Airflow, Node.js |
+| Security and observability | Elasticsearch, Kibana, Prometheus, Grafana, Suricata, Sigma, MITRE ATT&CK |
+| Backend and data | Go, Python, FastAPI, Kafka, ClickHouse, PostgreSQL, SQL, Apache Airflow, Node.js |
 | Cloud and infrastructure | AWS CloudTrail, IAM, S3, KMS, Docker, Terraform (lab), Azure (coursework) |
 | Testing and delivery | GitHub Actions, pytest, Playwright, Docker Compose |
 
