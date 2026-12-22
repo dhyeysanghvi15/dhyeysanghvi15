@@ -5,85 +5,71 @@
   </picture>
 </p>
 
-<p align="center">
-  <strong><a href="https://dhyeysanghvi15.github.io/aegis-cloud/">Aegis live demo</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi.com/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/dhyeysanghvi/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:sanghvidhyey@gmail.com">sanghvidhyey@gmail.com</a> &nbsp; · &nbsp; <a href="https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/">Try a detection</a></strong>
-</p>
+[Portfolio](https://dhyeysanghvi.com/) · [Résumé](https://dhyeysanghvi.com/resume) · [LinkedIn](https://www.linkedin.com/in/dhyeysanghvi/) · [Email](mailto:sanghvidhyey@gmail.com)
 
-I'm **Dhyey Sanghvi**, a **Cybersecurity and AI Engineer Intern at CloudFountain Inc.** I review cloud permissions and test what AI agents can read and change in Salesforce through OAuth 2.0 and the Model Context Protocol (MCP).
+I’m **Dhyey Sanghvi**, a full-time **Cybersecurity and AI Engineer Intern at CloudFountain Inc.** I review cloud permissions and test how AI agents use Salesforce APIs through OAuth 2.0 and the Model Context Protocol (MCP).
 
-**When a deal stays in the same stage, what stopped the update?** In one test, I ask an agent to advance a Salesforce opportunity without a required next step. I check the tool calls, inspect the API response and read the record back. That tells me whether the agent declined the request or Salesforce rejected the change.
+One test asks an agent to advance a deal with a required field missing. I trace the tool call, inspect the API response and read the record back to distinguish an agent refusal from a Salesforce validation error.
 
-[Try the Salesforce example on my portfolio](https://dhyeysanghvi.com/) &nbsp; · &nbsp; [View my two-page résumé](https://dhyeysanghvi.com/resume)
+I graduated from **Arizona State University** in May 2026 with a B.S. in Computer Science (Cybersecurity), a Mathematics minor and a certificate in Applied Business Data Analytics. I’m based in Tempe, AZ and open to relocation across the U.S. for **cloud security, detection engineering and backend engineering** roles.
 
-## Featured project · [Aegis](https://github.com/dhyeysanghvi15/aegis-cloud) · Cloud security and FinOps
+## [Aegis](https://github.com/dhyeysanghvi15/aegis-cloud) · Cloud security and FinOps
+
+In this simulation, checkout ran **$23,137 over forecast** because orders grew. An archive ran just **$48 over**, but a new external reader had access to restricted data. Aegis brings billing, permissions and business activity together so engineers can spot the higher-risk change.
+
+I built the Go and Python pipeline for 12 synthetic AWS and Azure workloads. Across two passes, it processed **70,488 Kafka deliveries** and stored each of the **34,560 unique charges** once in PostgreSQL.
 
 **[Open the live demo](https://dhyeysanghvi15.github.io/aegis-cloud/)** &nbsp; · &nbsp; [Case study](https://dhyeysanghvi.com/projects/aegis-cloud) &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/aegis-cloud) &nbsp; · &nbsp; [Test results](https://github.com/dhyeysanghvi15/aegis-cloud/actions/workflows/ci.yml)
 
-A checkout service is **$23,137 over forecast**. An archive is **$48 over**. Which should security investigate first? In this simulation, checkout handled more orders at a lower cost per order. The archive had a new external reader with access to restricted data.
-
-I built **Aegis** to connect cloud bills with access changes and business activity across 12 synthetic AWS and Azure workloads. Its Go and Python pipeline processed **70,488 Kafka deliveries** across two passes and recorded each of the **34,560 unique charges** once in PostgreSQL.
-
 [![Aegis dashboard showing cloud spend, risk exposure and a six-action response plan](https://raw.githubusercontent.com/dhyeysanghvi15/aegis-cloud/main/docs/console.png)](https://dhyeysanghvi15.github.io/aegis-cloud/)
 
-Try the [action planner](https://dhyeysanghvi15.github.io/aegis-cloud/#plan). Adding $10,000 to the budget leaves the plan unchanged. Giving the team one more engineering day lets it address a seventh issue.
-
-## More security projects
+## More projects
 
 ### [Relay](https://github.com/dhyeysanghvi15/relay-telemetry) · Audit log reliability
 
-**[Try the Relay demo](https://dhyeysanghvi15.github.io/relay-telemetry/)** &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/relay-telemetry) &nbsp; · &nbsp; [Benchmarks](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/benchmark.md) &nbsp; · &nbsp; [Failure tests](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/failure-drills.md)
+Verified individual Kafka event IDs through ClickHouse ingestion and quarantine. A single-host benchmark reached a median of **25,959 IDs/sec** across three synthetic runs.
 
-If one audit event disappears and another arrives twice, the row count still looks right. I built **Relay** in Go to verify every event ID as it moves from Kafka to ClickHouse, including records sent to quarantine.
-
-[![Relay incident replay showing a worker draining the backlog after a 16-second outage](https://raw.githubusercontent.com/dhyeysanghvi15/relay-telemetry/main/docs/console.png)](https://dhyeysanghvi15.github.io/relay-telemetry/)
-
-The browser demo replays four simulated incidents. In a separate **single-host benchmark** with Kafka and ClickHouse, Relay verified **25,959 IDs per second** at the median across three runs of 100,000 synthetic events. Every ID reached its expected destination.
+[Try the Relay demo](https://dhyeysanghvi15.github.io/relay-telemetry/) &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/relay-telemetry) &nbsp; · &nbsp; [Benchmarks](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/benchmark.md) &nbsp; · &nbsp; [Failure tests](https://github.com/dhyeysanghvi15/relay-telemetry/blob/main/docs/failure-drills.md)
 
 ### [Gatehouse](https://github.com/dhyeysanghvi15/gatehouse-mcp) · Access controls for AI agents
 
-What happens if an agent retries a credit after a timeout? I built a FastAPI gateway that checks the request with Open Policy Agent and stores the outcome in PostgreSQL. A retry returns the original result, so the simulated credit is applied only once. If the balance changes during review, Gatehouse rejects the stale request.
+Built a FastAPI gateway with Open Policy Agent and PostgreSQL. Retrying a simulated credit returns the original result. A balance change invalidates a pending approval.
 
 [Try the Gatehouse demo](https://dhyeysanghvi15.github.io/gatehouse-mcp/) &nbsp; · &nbsp; [Source code](https://github.com/dhyeysanghvi15/gatehouse-mcp)
 
 ### [AutoTriage](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard) · Alert correlation and triage
 
-I built a FastAPI service that groups related alerts into cases. An append-only SQLite event log lets an analyst replay a decision and see why the service assigned a particular score. After I fixed a worker that paused between queued alerts, a local test processed **1,000 synthetic alerts at 312.9 alerts/sec** with zero failures.
+Grouped alerts into cases and recorded scoring decisions in an append-only SQLite log so analysts can replay them.
 
 [Read the test report](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard/blob/main/TEST_REPORT.md) &nbsp; · &nbsp; [Run the project](https://github.com/dhyeysanghvi15/autotriage-soar-dashboard/blob/main/autotriage/docs/runbook.md)
 
 ### [Detection Pack Lab](https://github.com/dhyeysanghvi15/detection-pack-lab) · Testing detection rules
 
-I wrote 20 Sigma rules and a Python test harness that checks them against labeled events in CI. In one test, replaying **100 synthetic events** produced **all 28 expected alerts**.
+Wrote 20 Sigma rules and a Python test harness. A 100-event synthetic replay produced all 28 expected alerts.
 
 [Inspect an AWS admin access alert](https://dhyeysanghvi15.github.io/detection-pack-lab/rules/RULE-002/) &nbsp; · &nbsp; [Explore the rules](https://dhyeysanghvi15.github.io/detection-pack-lab/rules/) &nbsp; · &nbsp; [Test report](https://github.com/dhyeysanghvi15/detection-pack-lab/blob/main/docs/TEST_REPORT.md)
 
 ### [ThreatOps](https://github.com/dhyeysanghvi15/ThreatOps) · Incident investigation
 
-I built **10 investigation cases** with synthetic logs, Kibana queries and containment decisions. In one case, an unfamiliar login preceded an admin policy change by six minutes. The investigation traces who used the role three minutes later.
+Created 10 investigations using synthetic logs, Kibana queries and documented containment decisions.
 
 [Follow the IAM investigation](https://github.com/dhyeysanghvi15/ThreatOps/blob/main/reports/completed-examples/CASE-001-tech-report.md) &nbsp; · &nbsp; [Browse all cases](https://github.com/dhyeysanghvi15/ThreatOps#case-catalog)
 
 ### [CloudSentinel](https://github.com/dhyeysanghvi15/cloudsentinel) · Cloud access reviews
 
-I built an AWS lab that compares configuration snapshots and flags changes in access, logging and network controls. Its IAM policy checker explains how to narrow wildcard permissions and can run locally without AWS credentials.
+Compared AWS configuration snapshots and built a local IAM checker that suggests narrower permissions.
 
 [Compare sample scans](https://dhyeysanghvi15.github.io/cloudsentinel/scans/) &nbsp; · &nbsp; [Inspect the policy checker](https://github.com/dhyeysanghvi15/cloudsentinel/blob/main/api/app/policy_doctor.py)
 
-## Technical skills
+## Engineering experience
 
-| Area | Tools |
-| --- | --- |
-| AI and API security | Salesforce, OAuth 2.0, Model Context Protocol, Open Policy Agent, Postman |
-| Security and observability | Elasticsearch, Kibana, Prometheus, Grafana, Suricata, Sigma, MITRE ATT&CK |
-| Backend and data | Go, Python, FastAPI, Kafka, ClickHouse, PostgreSQL, SQL, Apache Airflow, Node.js |
-| Cloud and infrastructure | AWS CloudTrail, IAM, S3, KMS, Docker, Terraform (lab), Azure (coursework) |
-| Testing and delivery | GitHub Actions, pytest, Playwright, Docker Compose |
+**CloudFountain Inc.** · Cybersecurity and AI Engineer Intern · Full-time · July 2026 – present
 
-## Experience
+I review authentication settings, IAM policies and API exposure against NIST guidance and CIS Controls. I document reproducible Salesforce tests for access checks and record updates.
 
-**CloudFountain Inc.** · Cybersecurity and AI Engineer Intern · July 2026 – present
+**Eazy Route** · Backend lead, ASU capstone with Evolve HealthTech Solutions
 
-I review cloud access policies, authentication settings and API exposure against NIST guidance and CIS Controls. I also document Salesforce integration tests so the team can reproduce permission checks and verify which updates reach the database.
+I built API endpoints for clinician scheduling, mileage tracking and agency reporting with Node.js, Express, Prisma and PostgreSQL. I also integrated messaging with the React Native app and deployed services on AWS EC2.
 
 **Projacs International** · Cybersecurity Analyst Intern · May – July 2024
 
@@ -99,9 +85,14 @@ I automated data validation for 350+ faculty profiles with Python and Excel, red
 
 I tuned Suricata rules in Docker to reduce false positives by **26%** and correlated firewall, DHCP and application logs in Elasticsearch to reconstruct incidents.
 
-## Education and availability
+## Technical skills
 
-**Arizona State University** · B.S. in Computer Science (Cybersecurity), May 2026  
-Minor in Mathematics and certificate in Business Data Analytics
+| Area | Tools |
+| --- | --- |
+| AI and API security | Salesforce, OAuth 2.0, Model Context Protocol, Open Policy Agent, Postman |
+| Security and observability | Elasticsearch, Kibana, Prometheus, Grafana, Suricata, Sigma, MITRE ATT&CK |
+| Backend and data | Go, Python, FastAPI, Kafka, ClickHouse, PostgreSQL, SQL, Apache Airflow, Node.js, TypeScript |
+| Cloud and infrastructure | AWS CloudTrail, IAM, S3, KMS, Docker, Terraform (lab), Azure (coursework) |
+| Testing and delivery | GitHub Actions, pytest, Playwright, Docker Compose |
 
-Based in Tempe, Arizona. I'm open to **security engineering, detection engineering and backend roles** across the U.S. I can relocate and have U.S. work authorization through F-1 OPT.
+I’m authorized to work in the U.S. through F-1 OPT. [Get in touch](mailto:sanghvidhyey@gmail.com) or [view my résumé](https://dhyeysanghvi.com/resume).
