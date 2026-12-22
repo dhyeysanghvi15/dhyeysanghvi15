@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" role="img" aria-labelledby="title description">
-  <title id="title">Dhyey Sanghvi · Cybersecurity and AI Engineer Intern at CloudFountain Inc.</title>
+  <title id="title">Dhyey Sanghvi · Cybersecurity and AI Engineer at CloudFountain Inc.</title>
   <desc id="description">I test AI agents in Salesforce, review cloud access and verify API updates. A shield separates an agent request from its allowed and blocked outcomes.</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2=".4">
@@ -51,7 +51,7 @@
       <circle cx="9" cy="-7" r="6.5" fill="#80f5cd"/>
       <text x="35" font-size="28" fill="#89f1d5" font-weight="700">Now at CloudFountain Inc.</text>
       <text x="-3" y="79" font-size="57" letter-spacing="-2.7" font-weight="700" fill="#f8fbff">Dhyey Sanghvi<tspan fill="#81f1d2">.</tspan></text>
-      <text y="143" font-size="31" letter-spacing="-.5" fill="#dfecf8">Cybersecurity and AI Engineer Intern</text>
+      <text y="143" font-size="31" letter-spacing="-.5" fill="#dfecf8">Cybersecurity and AI Engineer</text>
     </g>
     <rect y="228" width="680" height="200" fill="#08172b" opacity=".82"/>
     <path d="M0 228H680M229 263v104M451 263v104" stroke="#315365" stroke-width="1.6"/>
