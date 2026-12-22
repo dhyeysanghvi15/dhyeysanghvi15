@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/cloudfountain-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/security-observability.svg?v=cloudfountain-1" width="100%" alt="Dhyey Sanghvi, Cybersecurity and AI Engineer Intern at CloudFountain Inc. I test AI agents in Salesforce, review cloud access and verify API updates." />
+    <img src="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/security-observability.svg?v=cloudfountain-1" width="100%" alt="Dhyey Sanghvi, Cybersecurity and AI Engineer at CloudFountain Inc. I test AI agents in Salesforce, review cloud access and verify API updates." />
   </picture>
 </p>
 
