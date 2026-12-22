@@ -11,6 +11,8 @@ I’m **Dhyey Sanghvi**, a full-time **Cybersecurity and AI Engineer at CloudFou
 
 One test asks an agent to advance a deal with a required field missing. I trace the tool call, inspect the API response and read the record back to distinguish an agent refusal from a Salesforce validation error.
 
+At [**Projacs International**](#projacs-international), I built pipelines that processed **over 1 TB of security telemetry per day** and helped analysts investigate AWS alerts across **12 regions**.
+
 I graduated from **Arizona State University** in May 2026 with a B.S. in Computer Science (Cybersecurity), a Mathematics minor and a certificate in Applied Business Data Analytics. I’m based in Tempe, AZ and open to relocation across the U.S. for **cloud security, detection engineering and backend engineering** roles.
 
 ## [Aegis](https://github.com/dhyeysanghvi15/aegis-cloud) · Cloud security and FinOps
@@ -63,25 +65,35 @@ Compared AWS configuration snapshots and built a local IAM checker that suggests
 
 ## Engineering experience
 
-**CloudFountain Inc.** · Cybersecurity and AI Engineer · Full-time · July 2026 – present
+### CloudFountain Inc.
+
+Cybersecurity and AI Engineer · Full-time · July 2026 – present
 
 I review authentication settings, IAM policies and API exposure against NIST guidance and CIS Controls. I document reproducible Salesforce tests for access checks and record updates.
 
-**Eazy Route** · Backend lead, ASU capstone with Evolve HealthTech Solutions
+### Projacs International
+
+**Cybersecurity Analyst Intern** · May – July 2024
+
+- **Detection and response** — I normalized AWS CloudTrail events from 12 regions for Elasticsearch, cutting alert triage time by **35%**.
+- **Data pipelines** — I built Python and PostgreSQL pipelines in Apache Airflow that processed over 1 TB of security telemetry daily and reduced API telemetry latency from **2 seconds to 300 milliseconds**.
+- **Cloud access** — I configured least-privilege IAM policies, KMS encryption and audit logging for an S3 data lake serving more than 100 users.
+
+### Eazy Route
+
+Backend lead, ASU capstone with Evolve HealthTech Solutions
 
 I built API endpoints for clinician scheduling, mileage tracking and agency reporting with Node.js, Express, Prisma and PostgreSQL. I also integrated messaging with the React Native app and deployed services on AWS EC2.
 
-**Projacs International** · Cybersecurity Analyst Intern · May – July 2024
+### Arizona State University
 
-I built Python and PostgreSQL pipelines in Apache Airflow that processed **over 1 TB of security telemetry daily** and reduced API telemetry latency from **2 seconds to 300 milliseconds**. I normalized CloudTrail events from **12 AWS regions** for Elasticsearch, cutting alert triage time by **35%**.
-
-I also configured least-privilege IAM policies, KMS encryption and audit logging for an S3 data lake serving more than 100 users.
-
-**Arizona State University** · Office Data Aide · August 2023 – January 2024
+Office Data Aide · August 2023 – January 2024
 
 I automated data validation for 350+ faculty profiles with Python and Excel, reducing manual entry by **75%**.
 
-**Keepet Containers** · Cybersecurity and IT Intern · May – August 2023
+### Keepet Containers
+
+Cybersecurity and IT Intern · May – August 2023
 
 I tuned Suricata rules in Docker to reduce false positives by **26%** and correlated firewall, DHCP and application logs in Elasticsearch to reconstruct incidents.
 
