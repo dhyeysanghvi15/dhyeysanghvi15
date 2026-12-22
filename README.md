@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/cloudfountain-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/security-observability.svg?v=cloudfountain-1" width="100%" alt="Dhyey Sanghvi, Cybersecurity and AI Engineer at CloudFountain Inc. I test AI agents in Salesforce, review cloud access and verify API updates." />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/cloudfountain-mobile.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/dhyeysanghvi15/dhyeysanghvi15/main/security-observability.svg?v=cloudfountain-2" width="100%" alt="Dhyey Sanghvi, Cybersecurity and AI Engineer at CloudFountain Inc. I test AI agents in Salesforce, review cloud access and verify API updates." />
   </picture>
 </p>
 
 [Portfolio](https://dhyeysanghvi.com/) · [Résumé](https://dhyeysanghvi.com/resume) · [LinkedIn](https://www.linkedin.com/in/dhyeysanghvi/) · [Email](mailto:sanghvidhyey@gmail.com)
 
-I’m **Dhyey Sanghvi**, a full-time **Cybersecurity and AI Engineer Intern at CloudFountain Inc.** I review cloud permissions and test how AI agents use Salesforce APIs through OAuth 2.0 and the Model Context Protocol (MCP).
+I’m **Dhyey Sanghvi**, a full-time **Cybersecurity and AI Engineer at CloudFountain Inc.** I review cloud permissions and test how AI agents use Salesforce APIs through OAuth 2.0 and the Model Context Protocol (MCP).
 
 One test asks an agent to advance a deal with a required field missing. I trace the tool call, inspect the API response and read the record back to distinguish an agent refusal from a Salesforce validation error.
 
@@ -63,7 +63,7 @@ Compared AWS configuration snapshots and built a local IAM checker that suggests
 
 ## Engineering experience
 
-**CloudFountain Inc.** · Cybersecurity and AI Engineer Intern · Full-time · July 2026 – present
+**CloudFountain Inc.** · Cybersecurity and AI Engineer · Full-time · July 2026 – present
 
 I review authentication settings, IAM policies and API exposure against NIST guidance and CIS Controls. I document reproducible Salesforce tests for access checks and record updates.
 
